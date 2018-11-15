@@ -1,2 +1,2 @@
 Welcome to the Bearmaps wiki!
-[[https://github.com/rafaProjects/Bearmaps/master/img/bearmaps-image.png|alt=bearmapsDemo]]
+[[https://github.com/rafaelProjects/Bearmaps/blob/master/bearmaps-image.png]]
